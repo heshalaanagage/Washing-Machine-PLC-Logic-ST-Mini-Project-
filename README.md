@@ -1,7 +1,7 @@
 # Washing-Machine-PLC-Logic-ST-Mini-Project-
 The system follows real washing machine logic including sequencing, timing, and safety handling.
 
-## 🔧 Features
+##  Features
 - Filling process using solenoid valve
 - Two-stage washing cycle with timers
 - Cooling delay between cycles
@@ -9,17 +9,16 @@ The system follows real washing machine logic including sequencing, timing, and 
 - Motor overload protection
 - Temperature indication system
 
-## 🛠️ Tools Used
+##  Tools Used
 - CODESYS (Structured Text)
 - PLC Logic Design
 
-## 🎯 Concept
+##  Concept
 The system follows real washing machine logic including sequencing, timing, and safety handling.
 
-## 📁 Files
+##  Files
 - Project file (CODESYS)
-- Report (PDF)
-- Simulation screenshots
+- Simulation Video
 
-## 🚀 Author
+##  Author
 Heshala Madhuwantha
